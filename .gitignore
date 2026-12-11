@@ -1,0 +1,7 @@
+﻿api/venv/
+api/__pycache__/
+api/*.pyc
+api/.env
+mobile/.dart_tool/
+mobile/build/
+mobile/.flutter-plugins*
